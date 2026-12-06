@@ -1,0 +1,7 @@
+customer_name,email,phone,order_date,amount,city
+Rahul Sharma,rahul.sharma@gmail.com,+919876543210,2026-11-05,1200.50,Hyderabad
+Priya Nair,priya.nair@yahoo.co.in,+919123456789,2026-11-07,850.00,Kochi
+Ankit Verma,ankit.verma@outlook,+919988776655,2026-11-07,2000.00,Delhi
+Sneha Reddy,sneha.r@gmail.com,+919876501234,2026-12-11,450.00,Secunderabad
+Mohammed Irfan,irfan@example.com,12345,2026-11-15,abc,Mumbai
+Kavya Iyer,kavya.iyer@gmail.com,+919000011111,2026-11-15,3499.00,Chennai

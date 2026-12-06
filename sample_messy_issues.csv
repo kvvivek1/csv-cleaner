@@ -1,0 +1,4 @@
+source_line,problem
+5,email: invalid email ('ankit.verma@outlook')
+8,phone: invalid phone ('12345')
+8,amount: invalid amount ('abc')
